@@ -74,12 +74,16 @@ You can also run this project in real devices. Run on Android device.
 
 	ionic run android
 
-This command will add android related codes to the project and build the project and package it into apk package and install it into an Android. Make sure you are running an Android device and it is connected to your system.	
+This command will add android platform essential codes to prepare the Android build environment. Then build the project and package it into a apk file and install it into Android devices. 
+
+**Make sure you are running an Android device and it is connected to your system**.	
 	
 Similarly, run on IOS device.
 
     ionic run ios
    
-ionic also provides a series tools for building apps effective, such as Labs, Creator, View, ionic.io platform. 	
+ionic also provides a series tools for building apps effective, such as Labs, Creator, View, ionic.io platform. Go to [ionic.io](http://ionic.io) for more details.
+
+Read the online [CLI docs](http://ionicframework.com/docs/v2/cli/) for full document of `ionic` command line.	
 	
     
