@@ -49,16 +49,16 @@ The project constructure is similar with the following:
 	---tsconfig.js
 	---typings.js
 	
-**app** is the source folder we will add codes.
-**hooks** place some scripts and applied in the ionic build lifecycle.
-**node_modules** is the npm package install folder.
-**resources** includes some ionic resources for project, such as app icon and splash picture etc.
-**typings** is the folder of TypeScript definition files.
-**www** includes the **index.html** and final build results.
-**config.xml** is the ionic config file.
-**gulpfile.js** is the Gulp build config file.
-**tsconfig.js** and **typings.js** is config file for TypeScript.
-**package.js** is the npm config file.
+* **app** is the source folder we will add codes.
+* **hooks** place some scripts and applied in the ionic build lifecycle.
+* **node_modules** is the npm package install folder.
+* **resources** includes some ionic resources for project, such as app icon and splash picture etc.
+* **typings** is the folder of TypeScript definition files.
+* **www** includes the **index.html** and final build results.
+* **config.xml** is the ionic config file.
+* **gulpfile.js** is the Gulp build config file.
+* **tsconfig.js** and **typings.js** is config file for TypeScript.
+* **package.js** is the npm config file.
 
 ## Run 
 
