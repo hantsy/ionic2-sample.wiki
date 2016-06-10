@@ -1,7 +1,7 @@
 #Getting Started with Ionic 2
 
 
-Ionic 2 is based on Angular 2, provides TypeScript and ES 6 support.
+Ionic 2 is based on Angular 2, and provides TypeScript and ES 6 support.
 
 ## Prerequisite
 
@@ -15,18 +15,18 @@ Currently, ionic 2 is still under active development, please read the [ionic 2 r
 
 Use `ionic start` command to create a new ionic project.
 
-   ionic start ionic2-sample blank --v2 --ts 
+    ionic start ionic2-sample blank --v2 --ts 
    
 This command will create a new folder named **ionic2-sample** for this project.
 
-**blank** is project template we used in this project. There are several templates provided by ionic:
+**blank** is the ionic project template we used in this project. There are several official templates provided by ionic:
 
 * **blank** is the simplest template, just an empty project with a simple home page.
 * **tabs** will add a tab based pages into the source codes.
 * **sidemenu** will create a sidemnu by default.
 * **tutorial** will generate some sample pages same as [the official getting started tutorial](http://ionicframework.com/docs/v2/getting-started/tutorial/).
 
-ionic is compatible with ionic 1, it is magic. **--v2** will tell ionic command to create a project for versoin 2.
+`ionic` is compatible with ionic 1, it is magic. **--v2** tells ionic command to create a project for versoin 2.
 
 **--ts** tells ionic command to use TypeScript as default language.
 
@@ -82,8 +82,8 @@ Similarly, run on IOS device.
 
     ionic run ios
    
-ionic also provides a series tools for building apps effective, such as Labs, Creator, View, ionic.io platform. Go to [ionic.io](http://ionic.io) for more details.
+ionic also provides a series of official tools to help you build apps effectively, such as Labs, Creator, View, and online ionic.io platform. Go to [ionic.io](http://ionic.io) for more details.
 
-Read the online [CLI docs](http://ionicframework.com/docs/v2/cli/) for full document of `ionic` command line.	
+Read the online [CLI docs](http://ionicframework.com/docs/v2/cli/) to get full description of `ionic` command line.	
 	
     
